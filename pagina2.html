@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicaciones de Préstamos | PrestaYa</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-header h1 {
+            font-weight: 700;
+            font-size: 3rem;
+        }
+
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: #007bff;
+            border-radius: 2px;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-img-top {
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            height: 180px;
+            object-fit: cover;
+        }
+        
+        .btn-visit {
+            font-weight: 600;
+            border-radius: 50px;
+            padding: 10px 20px;
+        }
+
+        .footer {
+            background-color: #343a40;
+            color: white;
+            padding: 40px 0;
+        }
+
+        .footer a {
+            color: #f8f9fa;
+            transition: color 0.3s;
+        }
+
+        .footer a:hover {
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html"><i class="bi bi-cash-coin"></i> PrestaYa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="pagina2.html">Préstamos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pagina3.html">Formulario</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Nuestras Aplicaciones</h1>
+            <p class="lead">Explora las mejores y más confiables aplicaciones para solicitar tu préstamo.</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 text-center">
+                    <img src="img/presenta.png" alt="DADA Presenta" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">DADA PRESENTA</h5>
+                        <p class="card-text text-muted">Préstamos rápidos y seguros desde tu móvil.</p>
+                        <a href="https://www.dadapresenta.com" target="_blank" class="btn btn-primary btn-visit">Visitar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 text-center">
+                    <img src="img/alaskashop.jpg" alt="AlaskaShop" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">ALASKASHOP</h5>
+                        <p class="card-text text-muted">Solicita tu préstamo y compra en línea.</p>
+                        <a href="https://h5.alaskashop.co/ar/alaskaShop/" target="_blank" class="btn btn-primary btn-visit">Visitar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 text-center">
+                    <img src="img/td finanza.png" alt="TD Finanza" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">TD FINANZA</h5>
+                        <p class="card-text text-muted">Finanzas personales y préstamos al instante.</p>
+                        <a href="https://bfsaoo.com/YNVVVf" target="_blank" class="btn btn-primary btn-visit">Visitar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 text-center">
+                    <img src="img/mega.png" alt="Megabillion" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">MEGABILLION</h5>
+                        <p class="card-text text-muted">Obtén grandes préstamos de forma sencilla.</p>
+                        <a href="https://bfsaoo.com/AnQRFb" target="_blank" class="btn btn-primary btn-visit">Visitar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 text-center">
+                    <img src="img/molina.png" alt="Molina Plata" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">MOLINA PLATA</h5>
+                        <p class="card-text text-muted">Tu solución financiera confiable y rápida.</p>
+                        <a href="https://bfsaoo.com/7viMFj" target="_blank" class="btn btn-primary btn-visit">Visitar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 text-center">
+                    <img src="img/micard.png" alt="Mi Card" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">MI CARD</h5>
+                        <p class="card-text text-muted">Préstamo fácil y seguro con Mi Card.</p>
+                        <a href="https://bfsaoo.com/ny6zee" target="_blank" class="btn btn-primary btn-visit">Visitar</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="mb-2">&copy; 2025 PrestaYa. Todos los derechos reservados.</p>
+            <div>
+                <a href="facebook.html" class="mx-2"><i class="bi bi-facebook fs-5"></i></a>
+                <a href="x.html" class="mx-2"><i class="bi bi-twitter-x fs-5"></i></a>
+                <a href="instagram.html" class="mx-2"><i class="bi bi-instagram fs-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
